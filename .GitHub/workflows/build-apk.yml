@@ -1,6 +1,7 @@
 name: Build MIHU Android APK
 
 on:
+# trigger build
   push:
     branches: [ "main", "master" ]
   workflow_dispatch:
